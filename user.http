@@ -1,0 +1,23 @@
+POST http://localhost:3000/register
+Content-Type: application/json
+
+{
+    "username": "kimm",
+    "password": "password123"
+}
+
+###
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "username": "testuser",
+    "password": "password123"
+}
+
+###
+GET http://localhost:3000/profile
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImlhdCI6MTc1NzM5NjAyNiwiZXhwIjoxNzU3Mzk5NjI2fQ.8WsOCCdFsb_VyDtnVYqleedO3c0oRYxU1yRPkCltJ58
+
+###
+GET http://localhost:3000/profile
